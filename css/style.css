@@ -1,0 +1,62 @@
+html {
+  background-color: antiquewhite;
+}
+#header {
+  background-color: greenyellow;
+  height: 100px;
+}
+main {
+  background-color: aquamarine;
+  height: 90vh;
+}
+
+.site-title {
+  padding-top: 100px;
+}
+.page-title {
+  text-align: center;
+}
+body {
+  color: blue;
+  font-weight: bold;
+  font-size: 20px;
+}
+.box {
+  max-width: 900px;
+  margin: 100px auto;
+}
+.app-box {
+  max-width: 1000px;
+  margin: 100px auto;
+}
+h1 {
+  text-align: center;
+}
+.content {
+  margin: 100px;
+  text-align: center;
+}
+dl {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 100px;
+}
+dt {
+  width: 30%;
+  padding: 10px;
+}
+dd {
+  width: 70%;
+  padding: 10px;
+}
+.back-link,
+.about-link,
+.app-link {
+  display: block;
+  text-decoration: none;
+  color: red;
+}
+.links {
+  display: flex;
+  justify-content: space-between;
+}
