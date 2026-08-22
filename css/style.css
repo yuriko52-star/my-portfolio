@@ -26,8 +26,26 @@ body {
   margin: 100px auto;
 }
 .app-box {
-  max-width: 1000px;
+  max-width: 1300px;
   margin: 100px auto;
+}
+.image {
+  width: 500px;
+  /* height: 300px; */
+}
+.flex-items {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 50px 0;
+}
+.app-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+.description {
+  text-align: center;
 }
 h1 {
   text-align: center;
